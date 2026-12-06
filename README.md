@@ -51,12 +51,11 @@
 | **[Personal Portfolio](https://portofolio-wandakhoirunnisa.vercel.app/)** | Responsive personal portfolio showcasing web development & UI/UX case studies. | `HTML` `CSS` `JavaScript` `Vercel` |
 
 ---
-
 ### 📊 GitHub Stats
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=wandakh&theme=tokyonight&hide_border=true" alt="Wanda's GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wandakh&theme=tokyo-night&hide_border=true" alt="Wanda's Activity Graph" />
+  <img src="https://komarev.com/ghpvc/?username=wandakh&color=0D9488&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
