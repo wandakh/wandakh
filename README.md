@@ -28,7 +28,7 @@ Aku suka membangun sistem dari database yang rapi sampai tampilan yang nyaman di
 
 | Proyek | Apa yang dibuat | Teknologi |
 | :--- | :--- | :--- |
-| **[Visual Data](https://github.com/wandakh/visual-data/tree/rombak-v12)** | Aplikasi web internal untuk mendigitalkan pengelolaan dan visualisasi data penjualan: autentikasi & role, CRUD transaksi, import/export Excel, dashboard interaktif, dan perhitungan margin. | `Laravel` `PHP` `MySQL` `Bootstrap` `Chart.js` |
+| **[Visual Data](https://github.com/wandakh/visual-data/tree/rombak-v12)** | Aplikasi web internal untuk mendigitalkan pengelolaan dan visualisasi data penjualan: autentikasi dengan RBAC, audit logs, CRUD transaksi, import/export Excel, dashboard interaktif, dan perhitungan margin. | `Laravel` `PHP` `MySQL` `Bootstrap` `Chart.js` |
 | **[Pigura Matahari](https://github.com/wandakh/pigura-matahari-kel6)** | Sistem manajemen pesanan, pelacakan pelanggan, dan katalog untuk UMKM pigura lokal di Purwokerto. Dikerjakan dalam tim, dan aku berperan sebagai **Tech Lead**. | `Laravel` `Tailwind CSS` `Alpine.js` `MySQL` |
 | **[Catering Database](https://github.com/wandakh/healthy-catering-database)** | Arsitektur basis data relasional untuk layanan catering sehat, dengan ERD, normalisasi, stored procedure, trigger, dan transaction management agar aturan bisnis berjalan otomatis dan data tetap konsisten. | `MySQL` `ERD` `SQL` |
 | **[Nugasin](https://www.figma.com/design/q1J5PwrZ7FQYCFnihoTZy5/Nugasin?node-id=0-1)** | Desain aplikasi manajemen tugas untuk mahasiswa, dengan fitur *Burnout Guard* yang dirancang dari analisis masalah pengguna. Aku berperan sebagai Product & UI/UX Designer. | `Figma` `FigJam` |
@@ -44,13 +44,13 @@ Aku suka membangun sistem dari database yang rapi sampai tampilan yang nyaman di
 
 **Frontend & UI/UX**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,figma" alt="Frontend & UI/UX" />
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,figma" alt="Frontend & UI/UX" />
 
 **Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
 
-Selain itu aku juga memakai SQL (ERD, normalisasi, stored procedure, trigger, view), Eloquent ORM, RBAC, migration & seeder, serta wireframing, prototyping, dan usability evaluation.
+Selain itu aku juga memakai Alpine.js, SQL (ERD, normalisasi, stored procedure, trigger, view), Eloquent ORM, RBAC, migration & seeder, serta wireframing, prototyping, dan usability evaluation.
 
 ---
 
