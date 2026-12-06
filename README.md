@@ -1,61 +1,69 @@
 <div align="center">
-  <h1>Hi there, I'm Wanda Khoirunnisa! 👋</h1>
-  <p>
-    <b>Backend-Oriented & Full-Stack Web Developer | Information Systems Student</b>
-  </p>
-  <p>
-    <a href="https://portofolio-wandakhoirunnisa.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-Visit_Website-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/wandakhoirunnisa" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-  </p>
+
+# Hi, aku Wanda Khoirunnisa 👋
+
+**Web Developer & UI/UX** · Mahasiswa S1 Sistem Informasi, Telkom University Purwokerto
+
+🔍 **Terbuka untuk magang** di Web Development, Backend, Full Stack, atau UI/UX
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Kunjungi_Website-0D9488?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-wandakhoirunnisa.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Terhubung-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wanda-khoirunnisa/)
+[![Email](https://img.shields.io/badge/Email-wandakh172@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wandakh172@gmail.com)
+
 </div>
 
 ---
 
-### 👩‍💻 About Me
-- 🎓 **Information Systems Undergraduate** at **Telkom University Purwokerto** (Software Engineering graduate from IDN Boarding School).
-- 🧑‍🏫 **Practicum Assistant** for **Database (Basis Data)** and **Design & User Experience**.
-- 🏆 **Best Intern Awardee (Peserta PKL Terbaik)** — Built the **"Visual Data"** internal sales monitoring system from scratch during my Full-Stack Web Developer internship at **PT Kinarya Selaras Solusi**.
-- 💻 Passionate about designing clean relational databases, building scalable REST APIs, and crafting responsive web applications with Laravel.
+## 👩‍💻 Tentang aku
+
+Aku suka membangun sistem dari database yang rapi sampai tampilan yang nyaman dipakai. Fokusku ada di web development, desain database, dan UI/UX.
+
+- 🏆 **PKL Terbaik** dari IDN Boarding School. Saat magang sebagai Web Developer Intern di **PT Kinarya Selaras Solusi**, aku merancang dan membangun sistem monitoring & visualisasi data penjualan dengan Laravel dan MySQL, termasuk arsitektur databasenya.
+- 🧑‍🏫 **Asisten praktikum** *Design & User Experience* dan *Basis Data* di Telkom University Purwokerto. Aku mendampingi mahasiswa dari wireframe, prototype, dan evaluasi usability sampai query SQL, ERD, dan normalisasi.
+- 🎓 Lulusan SMK Rekayasa Perangkat Lunak (IDN Boarding School), sekarang kuliah S1 Sistem Informasi.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🚀 Proyek unggulan
+
+| Proyek | Apa yang dibuat | Teknologi |
+| :--- | :--- | :--- |
+| **[Visual Data](https://github.com/wandakh/visual-data/tree/rombak-v12)** | Aplikasi web internal untuk mendigitalkan pengelolaan dan visualisasi data penjualan: autentikasi & role, CRUD transaksi, import/export Excel, dashboard interaktif, dan perhitungan margin. | `Laravel` `PHP` `MySQL` `Bootstrap` `Chart.js` |
+| **[Catering Database](https://github.com/wandakh/healthy-catering-database)** | Arsitektur basis data relasional untuk layanan catering sehat, dengan ERD, normalisasi, stored procedure, trigger, dan transaction management agar aturan bisnis berjalan otomatis dan data tetap konsisten. | `MySQL` `ERD` `SQL` |
+| **[Nugasin](https://www.figma.com/design/q1J5PwrZ7FQYCFnihoTZy5/Nugasin?node-id=0-1)** | Desain aplikasi manajemen tugas untuk mahasiswa, dengan fitur *Burnout Guard* yang dirancang dari analisis masalah pengguna. Aku berperan sebagai Product & UI/UX Designer. | `Figma` `FigJam` |
+| **[Portofolio Pribadi](https://portofolio-wandakhoirunnisa.vercel.app/)** | Situs portofolio dengan tema database & terminal, dibuat dari desain Figma sendiri tanpa framework. Ada filter proyek, playground SQL/ERD/User Flow, dan komentar publik. | `HTML` `CSS` `JavaScript` `Supabase` |
+
+---
+
+## 🛠️ Tech stack
 
 **Backend & Database**
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs" alt="Backend Stack" />
-</p>
+
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql" alt="Backend & Database" />
 
 **Frontend & UI/UX**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,figma" alt="Frontend & Design Stack" />
-</p>
 
-**DevOps, Deployment & Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,linux,vscode" alt="Tools Stack" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,figma" alt="Frontend & UI/UX" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
+
+Selain itu aku juga memakai SQL (ERD, normalisasi, stored procedure, trigger, view), Eloquent ORM, RBAC, migration & seeder, serta wireframing, prototyping, dan usability evaluation.
+
+---
+
+## 📚 Sertifikasi
+
+- SAP SCM500: Business Processes in Procurement (SAP University Partnership, 2026)
+- Dicoding Indonesia: Pengembang Software, Logika Pemrograman, Dasar Visualisasi Data, Dasar Pemrograman Web, dan Dasar Pemrograman JavaScript
 
 ---
 
-### 🚀 Featured Projects
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Visual Data](https://github.com/wandakh/visual-data)** | Internal sales monitoring & data visualization web app upgraded with RBAC, audit logs, and Excel import/export. | `Laravel` `MySQL` `Chart.js` `Bootstrap` |
-| **[Pigura Matahari](https://github.com/wandakh/pigura-matahari-kel6)** | Order management, customer tracking, and catalog system for a local framing SME (served as Tech Lead). | `Laravel` `Tailwind CSS` `Alpine.js` `MySQL` |
-| **[Healthy Catering DB](https://github.com/wandakh/healthy-catering-database)** | Relational database architecture and query optimization for a catering management system. | `MySQL` `ERD` `SQL` |
-| **[Personal Portfolio](https://portofolio-wandakhoirunnisa.vercel.app/)** | Responsive personal portfolio showcasing web development & UI/UX case studies. | `HTML` `CSS` `JavaScript` `Vercel` |
+## 📫 Mari terhubung
 
----
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=wandakh&theme=tokyonight&hide_border=true" alt="Wanda's GitHub Streak" />
-</div>
+Terbuka untuk peluang magang, kolaborasi, dan ngobrol soal web, database, atau UI/UX.
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=wandakh&color=0D9488&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
+- 🌐 [portofolio-wandakhoirunnisa.vercel.app](https://portofolio-wandakhoirunnisa.vercel.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/wanda-khoirunnisa/)
+- ✉️ wandakh172@gmail.com
